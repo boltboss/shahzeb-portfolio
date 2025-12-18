@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaikh Shahzeb | ML & Data Portfolio</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <h1>Shaikh Shahzeb</h1>
+      <h2>Machine Learning & Data Professional</h2>
+      <p>
+        I build data-driven systems and machine learning projects focused on
+        real-world problems.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="https://github.com/boltboss" target="_blank" class="btn">GitHub</a>
+        <a href="shahzeb_resume.pdf" target="_blank" class="btn">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <h3 class="section-title">Featured Projects</h3>
+
+    <div class="projects-grid">
+
+      <!-- ================= SENTIMENT ANALYSIS ================= -->
+      <article class="project-card" data-project="sentiment">
+        
+        <!-- SUMMARY (always visible) -->
+        <div class="project-summary">
+          <h4>Sentiment Analysis & Priority Scoring</h4>
+          <p>
+            Multi-class NLP system to classify text into High, Medium,
+            and Low priority sentiments.
+          </p>
+          <span class="tech">Python • NLP • Scikit-learn • Streamlit</span>
+        </div>
+
+        <!-- DETAILS (hidden by default later) -->
+        <div class="project-details">
+          
+          <h5>Overview</h5>
+          <p>
+            Built a sentiment classification system to support priority-based
+            decision making using NLP techniques and evaluation metrics.
+          </p>
+
+          <h5>Key Highlights</h5>
+          <ul>
+            <li>Multi-class classification (High / Medium / Low)</li>
+            <li>Evaluated using precision, recall, and F1-score</li>
+            <li>Interactive Streamlit-based interface</li>
+          </ul>
+
+          <h5>Visuals</h5>
+          <div class="project-images">
+            <img src="sentiment/streamlit-ui.png" alt="Sentiment Streamlit UI">
+            <img src="sentiment/confusion-matrix.png" alt="Confusion Matrix">
+          </div>
+
+          <h5>Links</h5>
+          <div class="project-links">
+            <a href="https://github.com/boltboss/IT-Support-Sentiment-Urgency-Classifier" target="_blank">GitHub</a>
+            <!-- <a href="https://YOUR_STREAMLIT_APP" target="_blank">Live Demo</a>--> <!--in future -->
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ================= NETWORK ANALYSIS ================= -->
+      <article class="project-card" data-project="network">
+        
+        <div class="project-summary">
+          <h4>Network Latency Analysis & Forecasting</h4>
+          <p>
+            Time-series analysis and forecasting of network performance
+            metrics using statistical models.
+          </p>
+          <span class="tech">Python • Pandas • Time Series • ARIMA</span>
+        </div>
+
+        <div class="project-details">
+
+          <h5>Overview</h5>
+          <p>
+            Analyzed network latency  and throughput data to identify trends
+            and forecast future behavior using ARIMA models.
+          </p>
+
+          <h5>Key Highlights</h5>
+          <ul>
+            <li>Exploratory data analysis of network metrics</li>
+            <li>Feature engineering using lags and rolling windows</li>
+            <li>Time-series forecasting with ARIMA</li>
+          </ul>
+
+          <h5>Visuals</h5>
+          <div class="project-images">
+            <img src="network/throughput_baseline_forecast.png" alt="Throughput Over Time">
+            <img src="network/latency_baseline_forecast.png" alt="Latency Forecast">
+          </div>
+
+          <h5>Links</h5>
+          <div class="project-links">
+            <a href="https://github.com/boltboss/network-latency-throughput-forecasting" target="_blank">GitHub</a>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- ================= ASTRO TIMES ================= -->
+      <article class="project-card" data-project="astro">
+        
+        <div class="project-summary">
+          <h4>Astro Times – Astronomy Learning Platform</h4>
+          <p>
+            A web-based platform designed to simplify astronomy concepts
+            for learners and enthusiasts.
+          </p>
+          <span class="tech">HTML • CSS • JavaScript • Vercel • React and Three.js</span>
+        </div>
+
+        <div class="project-details">
+
+          <h5>Overview</h5>
+          <p>
+            Astro Times is a learning platform aimed at making astronomy
+            accessible through structured content and visuals.
+          </p>
+
+          <h5>Key Highlights</h5>
+          <ul>
+            <li>Clean and responsive UI</li>
+            <li>Deployed on Vercel</li>
+            <li>MVP live, content expansion in progress</li>
+          </ul>
+
+          <h5>Visuals</h5>
+          <div class="project-images">
+            <img src="astro-times/homepage.png" alt="Astro Times Homepage">
+          </div>
+
+          <h5>Links</h5>
+          <div class="project-links">
+            <a href="https://github.com/boltboss/astro-times" target="_blank">GitHub</a>
+            <a href="https://astro-times.vercel.app/" target="_blank">Live Site</a>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <!-- SKILLS -->
+  <section class="section alt">
+    <div class="container">
+      <h3 class="section-title">Skills</h3>
+
+      <div class="skills-grid">
+        <div>
+          <h4>Programming</h4>
+          <p>Python, C++, SQL, Bash</p>
+        </div>
+        <div>
+          <h4>Machine Learning & Data</h4>
+          <p>NLP, Classification, Time Series, EDA</p>
+        </div>
+        <div>
+          <h4>Tools & Platforms</h4>
+          <p>Git, GitHub, Streamlit, Linux, MySQL</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section">
+    <div class="container">
+      <h3 class="section-title">Experience</h3>
+
+      <div class="experience">
+        <h4>Amazon</h4>
+        <span>ML Data Associate I | 2024 – 2025</span>
+        <ul>
+          <li>Annotated and evaluated datasets for generative AI models on Amazon Bedrock.</li>
+          <li>Reviewed AI-generated content using Responsible AI guidelines.</li>
+          <li>Improved model quality through structured data feedback.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section alt">
+    <div class="container">
+      <h3 class="section-title">About Me</h3>
+      <p class="about">
+        I’m a data and machine learning professional with hands-on experience
+        in model evaluation, analysis, and end-to-end project building.
+        I enjoy solving real-world problems using structured, data-driven approaches.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        📧 shaikhshahzeb0205@gmail.com •
+        <a href="https://github.com/boltboss" target="_blank">GitHub</a> •
+        <a href="https://linkedin.com/in/black-b02" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
